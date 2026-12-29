@@ -5,11 +5,11 @@
 ### Breast Cancer Wisconsin (Diagnostic) · TT-05-SVM
 
 [![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-[![scikit-learn](https://img.shields.io/badge/scikit--learn-SVM-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
+[![scikit-learn SVM](https://img.shields.io/badge/scikit--learn%20%7C%20SVM-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
 
-[![GitHub Source](https://img.shields.io/badge/GitHub-Source-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/NamNguyenHoangVn/breast-cancer-svm-classification)
-[![Hugging Face Model](https://img.shields.io/badge/🤗%20Model-breast--cancer--svm-yellow?style=for-the-badge)](https://huggingface.co/hoangnam12332/breast-cancer-svm)
-[![Hugging Face Dataset](https://img.shields.io/badge/🤗%20Dataset-breast--cancer--wisconsin-yellow?style=for-the-badge)](https://huggingface.co/datasets/hoangnam12332/breast-cancer-wisconsin)
+[![GitHub Source](https://img.shields.io/badge/GitHub%20%7C%20Source-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/NamNguyenHoangVn/breast-cancer-svm-classification)
+[![Hugging Face Model](https://img.shields.io/badge/🤗%20Model%20%7C%20breast--cancer--svm-yellow?style=for-the-badge)](https://huggingface.co/hoangnam12332/breast-cancer-svm)
+[![Hugging Face Dataset](https://img.shields.io/badge/🤗%20Dataset%20%7C%20breast--cancer--wisconsin-yellow?style=for-the-badge)](https://huggingface.co/datasets/hoangnam12332/breast-cancer-wisconsin)
 
 </div>
 
