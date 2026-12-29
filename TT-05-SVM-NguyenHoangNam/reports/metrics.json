@@ -1,0 +1,224 @@
+{
+  "label_convention": {
+    "0": "malignant",
+    "1": "benign"
+  },
+  "target_recall_malignant": 0.98,
+  "data": {
+    "rows": 569,
+    "features": 30,
+    "missing_feature_values": 0,
+    "missing_target_values": 0,
+    "class_counts": {
+      "0_malignant": 212,
+      "1_benign": 357
+    },
+    "feature_ranges": {
+      "area_mean": [
+        143.5,
+        2501.0
+      ],
+      "smoothness_mean": [
+        0.05263,
+        0.1634
+      ]
+    }
+  },
+  "split": {
+    "train_rows": 455,
+    "test_rows": 114,
+    "stratified": true,
+    "random_state": 42
+  },
+  "scale_comparison": {
+    "without_scaling": {
+      "recall_malignant": 0.8571428571428571,
+      "precision_malignant": 0.9,
+      "roc_auc": 0.9682539682539683,
+      "fn_malignant": 6,
+      "fp_malignant": 4,
+      "confusion_matrix": [
+        [
+          36,
+          6
+        ],
+        [
+          4,
+          68
+        ]
+      ],
+      "threshold": 0.5
+    },
+    "with_scaling": {
+      "recall_malignant": 0.9761904761904762,
+      "precision_malignant": 0.9534883720930233,
+      "roc_auc": 0.9940476190476191,
+      "fn_malignant": 1,
+      "fp_malignant": 2,
+      "confusion_matrix": [
+        [
+          41,
+          1
+        ],
+        [
+          2,
+          70
+        ]
+      ],
+      "threshold": 0.5
+    }
+  },
+  "kernel_comparison_C1_scaled": {
+    "linear": {
+      "recall_malignant": 0.9761904761904762,
+      "precision_malignant": 0.9761904761904762,
+      "roc_auc": 0.9953703703703705,
+      "fn_malignant": 1,
+      "fp_malignant": 1,
+      "confusion_matrix": [
+        [
+          41,
+          1
+        ],
+        [
+          1,
+          71
+        ]
+      ],
+      "threshold": 0.5
+    },
+    "rbf": {
+      "recall_malignant": 0.9761904761904762,
+      "precision_malignant": 0.9534883720930233,
+      "roc_auc": 0.9940476190476191,
+      "fn_malignant": 1,
+      "fp_malignant": 2,
+      "confusion_matrix": [
+        [
+          41,
+          1
+        ],
+        [
+          2,
+          70
+        ]
+      ],
+      "threshold": 0.5
+    },
+    "poly": {
+      "recall_malignant": 0.9047619047619048,
+      "precision_malignant": 1.0,
+      "roc_auc": 0.9953703703703703,
+      "fn_malignant": 4,
+      "fp_malignant": 0,
+      "confusion_matrix": [
+        [
+          38,
+          4
+        ],
+        [
+          0,
+          72
+        ]
+      ],
+      "threshold": 0.5
+    }
+  },
+  "grid_search": {
+    "best_params": {
+      "svm__C": 1,
+      "svm__gamma": "scale",
+      "svm__kernel": "rbf"
+    },
+    "best_cv_recall_malignant": 0.9705882352941178,
+    "cv_folds": 5,
+    "cv_scoring": "recall_score(pos_label=0)"
+  },
+  "best_model_default_threshold": {
+    "recall_malignant": 0.9761904761904762,
+    "precision_malignant": 0.9534883720930233,
+    "roc_auc": 0.9940476190476191,
+    "fn_malignant": 1,
+    "fp_malignant": 2,
+    "confusion_matrix": [
+      [
+        41,
+        1
+      ],
+      [
+        2,
+        70
+      ]
+    ],
+    "threshold": 0.5
+  },
+  "best_model_selected_threshold": {
+    "recall_malignant": 1.0,
+    "precision_malignant": 0.75,
+    "roc_auc": 0.9940476190476191,
+    "fn_malignant": 0,
+    "fp_malignant": 14,
+    "confusion_matrix": [
+      [
+        42,
+        0
+      ],
+      [
+        14,
+        58
+      ]
+    ],
+    "threshold": 0.0860343418468155
+  },
+  "support_vectors": {
+    "count": 108,
+    "percent_of_training_rows": 23.736263736263734,
+    "per_class": {
+      "malignant_0": 49,
+      "benign_1": 59
+    }
+  },
+  "logistic_regression_scaled": {
+    "recall_malignant": 0.9761904761904762,
+    "precision_malignant": 0.9111111111111111,
+    "roc_auc": 0.9953703703703705,
+    "fn_malignant": 1,
+    "fp_malignant": 4,
+    "confusion_matrix": [
+      [
+        41,
+        1
+      ],
+      [
+        4,
+        68
+      ]
+    ],
+    "threshold": 0.5
+  },
+  "explanation": {
+    "strong_correlated_groups": [
+      [
+        "radius_mean",
+        "perimeter_mean",
+        "area_mean"
+      ],
+      [
+        "radius_worst",
+        "perimeter_worst",
+        "area_worst"
+      ],
+      [
+        "concavity_mean",
+        "concave points_mean"
+      ],
+      [
+        "radius_se",
+        "perimeter_se",
+        "area_se"
+      ]
+    ],
+    "gamma_effect": "gamma controls RBF locality; too large can overfit.",
+    "c_effect": "C controls the penalty for margin violations; larger C narrows the margin and may overfit."
+  }
+}
